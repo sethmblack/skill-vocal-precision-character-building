@@ -3,7 +3,7 @@ name: vocal-precision-character-building
 description: Build characters from the voice outward using accent, rhythm, pitch, and vocal patterns as the foundation of character psychology
 license: MIT
 metadata:
-  version: 1.0.5287
+  version: 1.0.5288
   author: Seth Black
 repository: https://github.com/sethmblack/paks-skills
 keywords:
